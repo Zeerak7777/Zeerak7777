@@ -1,6 +1,6 @@
 # Hi, I'm Zeerak Mustafa Khan 
 
-### AI Engineer | Generative AI | Python Developer
+### AI Engineer | Generative AI | Agentic AI | Python Developer
 
 I'm a Computer Science graduate specializing in Data Science, interested in building practical applications using AI, machine learning and data.
 
